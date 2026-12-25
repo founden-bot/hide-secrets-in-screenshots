@@ -1,0 +1,6 @@
+- id: hide-secrets-in-screenshots
+  name: No secrets in pictures
+  description: Ends with an error when a PNG, JPEG, WebP or GIF holds an API key, a password or a login.
+  entry: hide-secrets-in-screenshots --check --only key,password,database
+  language: node
+  files: \.(png|jpe?g|webp|gif)$

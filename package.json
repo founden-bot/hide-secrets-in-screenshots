@@ -1,0 +1,24 @@
+{
+  "name": "hide-secrets-in-screenshots",
+  "version": "1.0.0",
+  "description": "Covers API keys, passwords, emails and other secrets in screenshots before ChatGPT, Claude or a pull request sees them. Runs on your computer. Command line, Node, Claude Code hook, pre-commit.",
+  "keywords": ["redact", "redact screenshot", "screenshot", "secrets", "api key", "secret scanning", "privacy", "pii", "ocr", "claude code", "claude code hook", "agent skill", "pre-commit", "chatgpt"],
+  "homepage": "https://snapapp.im/tools/hide-secrets-in-screenshot",
+  "bugs": "https://github.com/founden-bot/hide-secrets-in-screenshots/issues",
+  "repository": { "type": "git", "url": "git+https://github.com/founden-bot/hide-secrets-in-screenshots.git" },
+  "license": "MIT",
+  "author": "SnapApp (https://snapapp.im)",
+  "type": "module",
+  "bin": { "hide-secrets-in-screenshots": "bin/cli.js" },
+  "main": "./lib/index.js",
+  "types": "./lib/index.d.ts",
+  "exports": { ".": { "types": "./lib/index.d.ts", "default": "./lib/index.js" }, "./package.json": "./package.json" },
+  "files": ["bin", "lib", "skills", "LICENSE", "README.md"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "tesseract.js": "^7.0.0"
+  }
+}
