@@ -88,6 +88,8 @@ API keys and tokens of OpenAI, Anthropic, Stripe, GitHub, GitLab, AWS, Google, S
 
 On December 26, 2026 it covered 670 of 672 made-up secrets completely in 112 test screenshots: terminals, settings files, code, tickets, tables and chats, light and dark, letters of 11 to 16 pixels. The two it missed were a Google key and an email address whose letters were misread. **So look a picture over before you share it.** It reads the Latin alphabet, and it does not look for names, street addresses or faces.
 
+Benchmark dataset & raw per-seed outputs (DOI): [10.5281/zenodo.25643298](https://zenodo.org/records/25643298).
+
 If a key has already been in a public picture, replace the key. Covering the picture does not take it back.
 
 ## Who makes it
