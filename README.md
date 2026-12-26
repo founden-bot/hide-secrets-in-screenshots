@@ -123,3 +123,9 @@ jobs:
 - **Browser inspector & 1-click metadata stripper (zero upload):** [snapapp.im/from/github-action?to=redact](https://snapapp.im/from/github-action?to=redact&surface=readme)
 - **Permanent on-device redaction & SOP guides for Mac teams:** [SnapApp Mac Team Licences](https://snapapp.im/from/github-action?to=teams&surface=readme) ($149 for 5 Macs, $249 for 10, $299 unlimited, paid once with instant Stripe VAT/EIN invoice)
 - **Embed safe client-side redaction & screenshot annotation inside your own web app:** [SnapApp Annotate SDK](https://snapapp.im/from/github-action?to=annotate&surface=readme) (24 KB gzipped, zero dependencies, strict-CSP safe, free with a small mark or $199 once)
+
+
+## Drop-in GitHub Actions workflow & QA guide
+
+- Copy-paste PR & docs screenshot CI gate: [`examples/pr-screenshot-redaction-check.yml`](examples/pr-screenshot-redaction-check.yml)
+- QA, pull request & help-center redaction workflow guide: [`docs/qa-and-docs-screenshot-workflow.md`](docs/qa-and-docs-screenshot-workflow.md)
