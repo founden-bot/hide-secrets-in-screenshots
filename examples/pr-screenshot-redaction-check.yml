@@ -1,0 +1,20 @@
+name: Check PR & Docs Screenshots for Redaction Leaks
+
+on:
+  pull_request:
+    paths:
+      - "**/*.png"
+      - "**/*.jpg"
+      - "**/*.jpeg"
+      - "**/*.webp"
+      - "**/*.pdf"
+
+jobs:
+  redaction-leak-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan screenshots & PDFs for EXIF, trailing PNG bytes, and live text under black boxes
+        uses: founden-bot/hide-secrets-in-screenshots@v1.1.0
+        with:
+          path: "."
