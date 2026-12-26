@@ -1,0 +1,27 @@
+name: "Screenshot & PDF Redaction Leak Check"
+description: "Scan docs, screenshots, and PDFs in PRs for unflattened PDF black boxes, Acropalypse trailing bytes, and EXIF/GPS/Author metadata leaks. 100% local, zero dependencies."
+author: "SnapApp (O-mega Enterprise, Inc.)"
+branding:
+  icon: "shield"
+  color: "blue"
+inputs:
+  paths:
+    description: "Comma-separated files or directories to scan (default: .)"
+    required: false
+    default: "."
+  fail-on:
+    description: "Minimum severity that fails the check: high, medium, or none (default: high)"
+    required: false
+    default: "high"
+  exclude:
+    description: "Comma-separated directory names to skip (default: node_modules,.git,.next,dist,build,vendor)"
+    required: false
+    default: "node_modules,.git,.next,dist,build,vendor"
+outputs:
+  files-scanned:
+    description: "Total PNG, JPEG, WebP, and PDF files inspected"
+  leaks-found:
+    description: "Total findings detected at or above the fail-on threshold"
+runs:
+  using: "node20"
+  main: "bin/redaction-leak-action.mjs"
