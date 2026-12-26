@@ -129,3 +129,10 @@ jobs:
 
 - Copy-paste PR & docs screenshot CI gate: [`examples/pr-screenshot-redaction-check.yml`](examples/pr-screenshot-redaction-check.yml)
 - QA, pull request & help-center redaction workflow guide: [`docs/qa-and-docs-screenshot-workflow.md`](docs/qa-and-docs-screenshot-workflow.md)
+
+## Try Redacted Bug-Report & Editor Workflows Live
+
+- **Zero-Install Redacted Bug-Report Demo (runs locally in your browser):** [https://snapapp.im/s/demo-bug-report](https://snapapp.im/s/demo-bug-report) (includes 20% off Mac Team Packs with `TEAMSHARE20`, bringing 5 Macs from $149 to $119.20 once).
+- **Embed Irreversible Redaction Inside Tiptap 2 & 3 (`tiptap-image-editor@1.0.0`, MIT on npm):** `npm install tiptap-image-editor` | [npm package](https://www.npmjs.com/package/tiptap-image-editor) | [live demo](https://snapapp.im/annotate/tiptap) | [StackBlitz sandbox](https://stackblitz.com/github/founden-bot/snapapp-annotate/tree/main/examples/tiptap-react).
+- **Native macOS Desktop App for Engineering, QA & Docs Teams (v0.3.46, 100% local):** `brew tap founden-bot/tap && brew install --cask snapapp` | [Team Lifetime Packs ($149 / $249 / $299 once)](https://snapapp.im/teams).
+- **Create a Free SnapApp Workspace Account (instant access):** [https://snapapp.im/login?mode=signup&next=/app](https://snapapp.im/login?mode=signup&next=/app).
