@@ -99,3 +99,27 @@ If a key has already been in a public picture, replace the key. Covering the pic
 Found a secret it misses? [Open an issue](https://github.com/founden-bot/hide-secrets-in-screenshots/issues) with the kind of secret and the program it was in, never the real secret.
 
 MIT licence.
+## GitHub Action: catch screenshot & PDF redaction leaks in PRs
+
+Add `.github/workflows/redaction-check.yml` to block unflattened PDF black boxes over live text, Acropalypse (`CVE-2023-21036`) trailing bytes after PNG `IEND` / JPEG `EOI`, and EXIF/GPS/Author metadata leaks in `docs/`, `public/`, and pull requests (100% local Node 20, zero dependencies):
+
+```yaml
+name: Screenshot & PDF Redaction Check
+on:
+  pull_request:
+    paths: ["docs/**", "public/**", "**/*.png", "**/*.jpg", "**/*.webp", "**/*.pdf"]
+
+jobs:
+  redaction-leak-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: founden-bot/hide-secrets-in-screenshots@v1.1.0
+        with:
+          paths: "docs,public"
+          fail-on: "high"
+```
+
+- **Browser inspector & 1-click metadata stripper (zero upload):** [snapapp.im/from/github-action?to=redact](https://snapapp.im/from/github-action?to=redact&surface=readme)
+- **Permanent on-device redaction & SOP guides for Mac teams:** [SnapApp Mac Team Licences](https://snapapp.im/from/github-action?to=teams&surface=readme) ($149 for 5 Macs, $249 for 10, $299 unlimited, paid once with instant Stripe VAT/EIN invoice)
+- **Embed safe client-side redaction & screenshot annotation inside your own web app:** [SnapApp Annotate SDK](https://snapapp.im/from/github-action?to=annotate&surface=readme) (19 KB gzipped, zero dependencies, strict-CSP safe, free with a small mark or $199 once)
