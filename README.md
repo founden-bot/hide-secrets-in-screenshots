@@ -121,7 +121,7 @@ jobs:
 ```
 
 - **Browser inspector & 1-click metadata stripper (zero upload):** [snapapp.im/from/github-action?to=redact](https://snapapp.im/from/github-action?to=redact&surface=readme)
-- **Permanent on-device redaction & SOP guides for Mac teams:** [SnapApp Mac Team Licences](https://snapapp.im/from/github-action?to=teams&surface=readme) ($149 for 5 Macs, $249 for 10, $299 unlimited, paid once with instant Stripe VAT/EIN invoice)
+- **Permanent on-device redaction & SOP guides for Mac teams:** [SnapApp Mac Team Licences](https://snapapp.im/from/github-action?to=teams&surface=readme) ($79 for 5 Macs, $139 for 10, $299 unlimited, paid once with instant Stripe VAT/EIN invoice)
 - **Embed safe client-side redaction & screenshot annotation inside your own web app:** [SnapApp Annotate SDK](https://snapapp.im/from/github-action?to=annotate&surface=readme) (24 KB gzipped, zero dependencies, strict-CSP safe, free with a small mark or $199 once)
 
 
@@ -132,7 +132,7 @@ jobs:
 
 ## Try Redacted Bug-Report & Editor Workflows Live
 
-- **Zero-Install Redacted Bug-Report Demo (runs locally in your browser):** [https://snapapp.im/s/demo-bug-report](https://snapapp.im/s/demo-bug-report) (includes 20% off Mac Team Packs with `TEAMSHARE20`, bringing 5 Macs from $149 to $119.20 once).
+- **Zero-Install Redacted Bug-Report Demo (runs locally in your browser):** [https://snapapp.im/s/demo-bug-report](https://snapapp.im/s/demo-bug-report) (includes 20% off Mac Team Packs with `TEAMSHARE20`, bringing 5 Macs from $79 to $63.20 once).
 - **Embed Irreversible Redaction Inside Tiptap 2 & 3 (`tiptap-image-editor@1.0.0`, MIT on npm):** `npm install tiptap-image-editor` | [npm package](https://www.npmjs.com/package/tiptap-image-editor) | [live demo](https://snapapp.im/annotate/tiptap) | [StackBlitz sandbox](https://stackblitz.com/github/founden-bot/snapapp-annotate/tree/main/examples/tiptap-react).
-- **Native macOS Desktop App for Engineering, QA & Docs Teams (v0.3.46, 100% local):** `brew tap founden-bot/tap && brew install --cask snapapp` | [Team Lifetime Packs ($149 / $249 / $299 once)](https://snapapp.im/teams).
+- **Native macOS Desktop App for Engineering, QA & Docs Teams (v0.3.46, 100% local):** `brew tap founden-bot/tap && brew install --cask snapapp` | [Team Lifetime Packs ($79 / $139 / $299 once)](https://snapapp.im/teams).
 - **Create a Free SnapApp Workspace Account (instant access):** [https://snapapp.im/login?mode=signup&next=/app](https://snapapp.im/login?mode=signup&next=/app).

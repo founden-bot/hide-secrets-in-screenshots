@@ -17,5 +17,5 @@ Engineering, QA, and documentation teams routinely attach screenshots to GitHub 
    - Drop [`examples/pr-screenshot-redaction-check.yml`](../examples/pr-screenshot-redaction-check.yml) into `.github/workflows/` to run `founden-bot/hide-secrets-in-screenshots@v1.1.0` on every PR with PNG, JPEG, WebP, or PDF changes.
    - Or inspect any single file locally in your browser at [snapapp.im/tools/redaction-leak-check](https://snapapp.im/tools/redaction-leak-check).
 3. **Equip your Mac team or embed inside your own web app (pay once)**:
-   - **Mac Team Licences**: $149 for 5 Macs, $249 for 10 Macs, or $299 Unlimited Org (paid once on Stripe with instant VAT/EIN invoice): [snapapp.im/teams](https://snapapp.im/teams)
+   - **Mac Team Licences**: $79 for 5 Macs, $139 for 10 Macs, or $299 Unlimited Org (paid once on Stripe with instant VAT/EIN invoice): [snapapp.im/teams](https://snapapp.im/teams)
    - **In-App Screenshot Editor SDK**: `npm install snapapp-annotate` (24 KB gzipped, zero dependencies, strict CSP, free with a small mark or $199 once): [snapapp.im/annotate](https://snapapp.im/annotate)
