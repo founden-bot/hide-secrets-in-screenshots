@@ -1,0 +1,13 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/founden-bot/hide-secrets-in-screenshots",
+  "public_key": "pk_JTpSG3EQjogOPmWAnXvkr",
+  "projectTitle": "Hide secrets in screenshots",
+  "description": "Command line tool, Claude Code hook and GitHub Action that covers API keys, passwords, emails and other private details in a screenshot with solid, labelled bars, on your own computer. For pictures that go to an AI assistant, a pull request or a ticket.",
+  "excludeFolders": ["test", "lib", "bin"],
+  "rules": [
+    "Install with npm install -g github:founden-bot/hide-secrets-in-screenshots (Node 20 or newer), then run hide-secrets-in-screenshots shot.png: it writes shot.safe.png beside it.",
+    "The bars are solid and the same secret gets the same label everywhere, so nothing under them can be recovered. Look at the result before sharing it: recognition can miss a detail.",
+    "When the users of a web app choose themselves what to hide, the editor snapapp-annotate does that in the browser: https://snapapp.im/annotate"
+  ]
+}
