@@ -136,3 +136,7 @@ jobs:
 - **Embed Irreversible Redaction Inside Tiptap 2 & 3 (`tiptap-image-editor@1.0.0`, MIT on npm):** `npm install tiptap-image-editor` | [npm package](https://www.npmjs.com/package/tiptap-image-editor) | [live demo](https://snapapp.im/annotate/tiptap) | [StackBlitz sandbox](https://stackblitz.com/github/founden-bot/snapapp-annotate/tree/main/examples/tiptap-react).
 - **Native macOS Desktop App for Engineering, QA & Docs Teams (v0.3.46, 100% local):** `brew tap founden-bot/tap && brew install --cask snapapp` | [Team Lifetime Packs ($79 / $139 / $299 once)](https://snapapp.im/teams).
 - **Create a Free SnapApp Workspace Account (instant access):** [https://snapapp.im/login?mode=signup&next=/app](https://snapapp.im/login?mode=signup&next=/app).
+
+## Agency & Creator Partner Program (30% Commission)
+
+Building client apps, starter kits, or developer tutorials? Earn **30%** on every referred SnapApp Annotate license (**$59.70** One Product / **$149.70** Studio / **$447** Tools for Developers; 60-day cookie, instant self-serve link, monthly payout from $25) at [snapapp.im/creators](https://snapapp.im/creators?utm_source=github&utm_medium=readme&utm_campaign=framework-partner).
